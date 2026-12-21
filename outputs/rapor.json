@@ -1,0 +1,68 @@
+{
+  "tarih": "2026-12-20T21:22:27",
+  "toplam_bulgu": 7,
+  "severity_ozeti": {
+    "Critical": 4,
+    "High": 1,
+    "Medium": 2,
+    "Low": 0
+  },
+  "bulgular": [
+    {
+      "dosya": "ornek_dosyalar/config.py",
+      "satir": 2,
+      "kural": "AWS Access Key ID",
+      "severity": "Critical",
+      "ornek": "AKIA****************",
+      "oneri": "Anahtarı AWS IAM'den hemen devre dışı bırakıp yenisini üretin; .env kullanın."
+    },
+    {
+      "dosya": "ornek_dosyalar/config.py",
+      "satir": 3,
+      "kural": "AWS Secret Access Key",
+      "severity": "Critical",
+      "ornek": "aws_*************************************************************",
+      "oneri": "Secret key'i iptal edin; kodda değil ortam değişkeninde tutun."
+    },
+    {
+      "dosya": "ornek_dosyalar/config.py",
+      "satir": 4,
+      "kural": "Google API Key",
+      "severity": "High",
+      "ornek": "AIza***********************************",
+      "oneri": "Google Cloud/AI Studio'dan anahtarı silin, yenisini kısıtlı yetkiyle oluşturun."
+    },
+    {
+      "dosya": "ornek_dosyalar/config.py",
+      "satir": 5,
+      "kural": "Koda Gömülü Parola/Token",
+      "severity": "Medium",
+      "ornek": "pass*************************",
+      "oneri": "Parolayı koddan çıkarıp ortam değişkeninden okuyun."
+    },
+    {
+      "dosya": "ornek_dosyalar/deploy.yaml",
+      "satir": 2,
+      "kural": "Koda Gömülü Parola/Token",
+      "severity": "Medium",
+      "ornek": "toke***********************",
+      "oneri": "Parolayı koddan çıkarıp ortam değişkeninden okuyun."
+    },
+    {
+      "dosya": "ornek_dosyalar/id_rsa_sahte.txt",
+      "satir": 1,
+      "kural": "Özel Anahtar (Private Key)",
+      "severity": "Critical",
+      "ornek": "----***************************",
+      "oneri": "Anahtar çiftini yenileyin ve eskisini her yerden kaldırın."
+    },
+    {
+      "dosya": "ornek_dosyalar/notlar.txt",
+      "satir": 1,
+      "kural": "OpenAI API Key",
+      "severity": "Critical",
+      "ornek": "sk-p**********************************",
+      "oneri": "Anahtarı OpenAI panelinden iptal edin; .env + .gitignore kullanın."
+    }
+  ]
+}

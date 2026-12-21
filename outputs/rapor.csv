@@ -1,0 +1,8 @@
+dosya,satir,kural,severity,ornek,oneri
+ornek_dosyalar/config.py,2,AWS Access Key ID,Critical,AKIA****************,Anahtarı AWS IAM'den hemen devre dışı bırakıp yenisini üretin; .env kullanın.
+ornek_dosyalar/config.py,3,AWS Secret Access Key,Critical,aws_*************************************************************,Secret key'i iptal edin; kodda değil ortam değişkeninde tutun.
+ornek_dosyalar/config.py,4,Google API Key,High,AIza***********************************,"Google Cloud/AI Studio'dan anahtarı silin, yenisini kısıtlı yetkiyle oluşturun."
+ornek_dosyalar/config.py,5,Koda Gömülü Parola/Token,Medium,pass*************************,Parolayı koddan çıkarıp ortam değişkeninden okuyun.
+ornek_dosyalar/deploy.yaml,2,Koda Gömülü Parola/Token,Medium,toke***********************,Parolayı koddan çıkarıp ortam değişkeninden okuyun.
+ornek_dosyalar/id_rsa_sahte.txt,1,Özel Anahtar (Private Key),Critical,----***************************,Anahtar çiftini yenileyin ve eskisini her yerden kaldırın.
+ornek_dosyalar/notlar.txt,1,OpenAI API Key,Critical,sk-p**********************************,Anahtarı OpenAI panelinden iptal edin; .env + .gitignore kullanın.
