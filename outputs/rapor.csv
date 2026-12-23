@@ -5,4 +5,3 @@ ornek_dosyalar/config.py,4,Google API Key,High,AIza*****************************
 ornek_dosyalar/config.py,5,Koda Gömülü Parola/Token,Medium,pass*************************,Parolayı koddan çıkarıp ortam değişkeninden okuyun.
 ornek_dosyalar/deploy.yaml,2,Koda Gömülü Parola/Token,Medium,toke***********************,Parolayı koddan çıkarıp ortam değişkeninden okuyun.
 ornek_dosyalar/id_rsa_sahte.txt,1,Özel Anahtar (Private Key),Critical,----***************************,Anahtar çiftini yenileyin ve eskisini her yerden kaldırın.
-ornek_dosyalar/notlar.txt,1,OpenAI API Key,Critical,sk-p**********************************,Anahtarı OpenAI panelinden iptal edin; .env + .gitignore kullanın.
