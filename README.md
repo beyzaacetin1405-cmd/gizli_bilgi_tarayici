@@ -27,11 +27,14 @@ Proje hazırlanırken dosya okuma, analiz yapma, sonuçları sınıflandırma ve
 
 Proje içerisinde farklı amaçlarla kullanılan klasör ve dosyalar bulunmaktadır.
 
-- `ornek_dosyalar/`: Analiz işlemlerinde kullanılan örnek dosyaları içerir.
-- `outputs/`: Analiz sonucunda oluşturulan çıktıların kaydedildiği klasördür.
-- `notlar.txt`: Örnek dosyalar içerisinde bulunan metin dosyasıdır.
-- `README.md`: Projenin amacı, özellikleri ve kullanım bilgilerini açıklar.
-- `NOTLAR.md`: Projeyle ilgili açıklamaları ve önemli notları içerir.
+- `tarayici.py`: Ana tarama programıdır.
+- `ornek_dosyalar/`: Analiz için kullanılan örnek dosyaları içerir.
+- `outputs/`: CSV, JSON, Markdown ve grafik çıktılarını içerir.
+- `docs/`: Akış şeması ve ekran görüntülerini içerir.
+- `rapor/`: Proje PDF raporunu içerir.
+- `requirements.txt`: Projenin ihtiyaç duyduğu Python paketlerini içerir.
+- `README.md`: Proje hakkında bilgi verir.
+- `NOTLAR.md`: Geliştirme sürecinde yaşananları açıklar.
 
 ## Veri Kaynağı
 Gerçek veri kullanılmamıştır. ornek_dosyalar klasöründeki tüm anahtarlar SAHTEDİR ve test için elle hazırlanmıştır.
@@ -43,6 +46,12 @@ AWS anahtar biçimi için örnek kaynak: https://docs.aws.amazon.com/IAM/latest/
 3. Sadece metin dosyalarını tarar; ikili dosyalar ve Git geçmişi taranmaz.
 4. Bir anahtarın gerçekten geçerli olup olmadığını doğrulamaz.
 
+## Akış Şeması
+
+Projenin çalışma aşamalarını gösteren akış şeması aşağıda verilmiştir.
+
+![Proje Akış Şeması](docs/akis_semasi.png)
+
 ## Projenin Çalışma Mantığı
 
 Proje çalıştırıldığında öncelikle belirlenen örnek dosyalar incelenir. Dosyaların içerisinde bulunan bilgiler kontrol edilir ve belirlenen kurallara uygun olan bulgular tespit edilir.
@@ -53,27 +62,43 @@ Bu işlem sayesinde analiz sonuçları programın çalıştığı ekrandan takip
 
 ## Örnek Çalıştırma Sonucu
 
-Yapılan denemelerden birinde toplam 6 adet bulgu tespit edilmiştir.
+Yapılan denemelerden birinde toplam 7 adet bulgu tespit edilmiştir.
 
 Sonuçların önem seviyelerine göre dağılımı şu şekildedir:
 
-- Critical: 4 bulgu
-- High: 1 bulgu
-- Medium: 2 bulgu
-- Low: 0 bulgu
+| Önem Seviyesi | Bulgu Sayısı |
+|---|---:|
+| Critical | 4 |
+| High | 1 |
+| Medium | 2 |
+| Low | 0 |
+| Toplam | 7 |
 
 Toplam Bulgu Sayısı: 7
 
 Bu sonuçlar programın örnek dosyalar üzerinde yaptığı analizlerden elde edilmiştir.
 
+### Bulgu Dağılım Grafiği
+
+![Bulgu Dağılım Grafiği](outputs/severity_grafik.png)
+
 ## Nasıl Çalıştırılır?
 
-1. Proje klasörü Visual Studio Code ile açılır.
-2. Gerekli dosyaların proje içerisinde bulunduğu kontrol edilir.
-3. VS Code içerisinden Terminal bölümü açılır.
-4. Projenin ana Python dosyası çalıştırılır.
-5. Analiz işlemi tamamlandıktan sonra ekranda gösterilen sonuçlar incelenir.
-6. Oluşturulan çıktı dosyaları outputs klasöründen kontrol edilir.
+1. Proje klasörü VS Code ile açılır.
+2. Terminal açılır.
+3. Sanal ortam etkinleştirilir:
+
+   source venv/bin/activate
+
+4. Gerekli paketler yüklenir:
+
+   pip install -r requirements.txt
+
+5. Program çalıştırılır:
+
+   python tarayici.py
+
+6. Oluşturulan sonuçlar outputs klasöründen incelenir.
 
 Çalıştırma sırasında kullanılan dosyaların proje klasörü içerisinde bulunmasına dikkat edilmelidir.
 

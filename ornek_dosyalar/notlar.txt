@@ -3,4 +3,4 @@
 - Bazı dosyaların doğru şekilde taranmaması hakkında sorunlar yaşadım.
 - Karşılaştığım sorunları kodları inceleyerek çözmeye çalıştım.
 - Tarama sonuçlarının sadece ekranda değil, CSV ve JSON dosyalarına kaydedilmesini de sağladım.
-- Sonuçları anlaşır hale getirmek için grafik ve özet oluşturdum.
+- Sonuçları anlaşır hale getirmek için grafik ve özet oluşturdum.OPENAI_API_KEY = "sk-proj-abcdefghijklmnopqrstuvwxyz1234567890"

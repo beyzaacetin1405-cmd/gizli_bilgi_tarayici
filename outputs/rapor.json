@@ -1,8 +1,8 @@
 {
-  "tarih": "2026-12-23T10:41:11",
-  "toplam_bulgu": 6,
+  "tarih": "2026-12-23T13:43:34",
+  "toplam_bulgu": 7,
   "severity_ozeti": {
-    "Critical": 3,
+    "Critical": 4,
     "High": 1,
     "Medium": 2,
     "Low": 0
@@ -55,6 +55,14 @@
       "severity": "Critical",
       "ornek": "----***************************",
       "oneri": "Anahtar çiftini yenileyin ve eskisini her yerden kaldırın."
+    },
+    {
+      "dosya": "ornek_dosyalar/notlar.txt",
+      "satir": 6,
+      "kural": "OpenAI API Key",
+      "severity": "Critical",
+      "ornek": "sk-p****************************************",
+      "oneri": "Anahtarı OpenAI panelinden iptal edin; .env + .gitignore kullanın."
     }
   ]
 }
