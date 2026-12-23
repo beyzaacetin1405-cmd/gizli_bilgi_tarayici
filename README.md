@@ -33,6 +33,16 @@ Proje içerisinde farklı amaçlarla kullanılan klasör ve dosyalar bulunmaktad
 - `README.md`: Projenin amacı, özellikleri ve kullanım bilgilerini açıklar.
 - `NOTLAR.md`: Projeyle ilgili açıklamaları ve önemli notları içerir.
 
+## Veri Kaynağı
+Gerçek veri kullanılmamıştır. ornek_dosyalar klasöründeki tüm anahtarlar SAHTEDİR ve test için elle hazırlanmıştır.
+AWS anahtar biçimi için örnek kaynak: https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_access-keys.html
+
+## Sınırlılıklar
+1. Regex yalnızca bilinen desenleri yakalar; farklı biçimli anahtarlar kaçabilir.
+2. Yanlış alarm ve kaçırma olabilir; entropi analizi yoktur.
+3. Sadece metin dosyalarını tarar; ikili dosyalar ve Git geçmişi taranmaz.
+4. Bir anahtarın gerçekten geçerli olup olmadığını doğrulamaz.
+
 ## Projenin Çalışma Mantığı
 
 Proje çalıştırıldığında öncelikle belirlenen örnek dosyalar incelenir. Dosyaların içerisinde bulunan bilgiler kontrol edilir ve belirlenen kurallara uygun olan bulgular tespit edilir.
@@ -47,11 +57,12 @@ Yapılan denemelerden birinde toplam 6 adet bulgu tespit edilmiştir.
 
 Sonuçların önem seviyelerine göre dağılımı şu şekildedir:
 
-- Critical: 3 bulgu
+- Critical: 4 bulgu
 - High: 1 bulgu
 - Medium: 2 bulgu
+- Low: 0 bulgu
 
-Toplam Bulgu Sayısı: 6
+Toplam Bulgu Sayısı: 7
 
 Bu sonuçlar programın örnek dosyalar üzerinde yaptığı analizlerden elde edilmiştir.
 
